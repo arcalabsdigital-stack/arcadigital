@@ -570,3 +570,33 @@ Ponto para o advogado: "mentoria" pode sugerir acompanhamento individual. O text
 - Busca por "curso" como palavra inteira (maiúsculas ou minúsculas) no repositório: sobram **3 em `index.html`** (`href="#curso"` ×2 e `id="curso"`, mantidos de propósito) e **28 neste CHANGELOG** (histórico). Nenhuma em `contrate/`, `assets/`, `worker/`, termos ou política.
 - Chrome real (playwright-core), 360 a 1920px: sem rolagem horizontal e sem erros de JavaScript. O menu completo cabe em uma linha a partir de 1280px. A 1280px o espaço entre o logo e "A Mentoria" caiu de 24px para 16px (igual ao espaço entre os itens), sem sobreposição. Abaixo disso entra o hambúrguer, como antes.
 - Os 8 links do WhatsApp com mensagem decodificam certo, e o clique em "Tirar dúvidas no WhatsApp" gerou a URL com "…sobre a mentoria Do Zero ao App." (requisição interceptada, nada foi enviado).
+
+
+---
+
+## Ajuste: sem comunidade na Hotmart e turma atemporal (2026-12-16)
+
+Branch `ajuste/sem-comunidade-turma-atemporal`, criada da `main` em `f480d4b`.
+
+### O que mudou
+
+- **Comunidade removida:** seção "Comunidade" inteira (com os cartões "Acompanhamento do Marcos", "Conteúdo atualizado" e "Troca entre alunos"), item do menu, fato do hero, item de "O que está incluso", linha do quadro da turma, pergunta "Como funciona a comunidade?" e menções no FAQ de acesso, na bio do instrutor e na chamada final. A Hotmart segue citada para gravações, pagamento e liberação do material.
+- **Turma atemporal:** "Turma 1" → "próxima turma" (selo do hero, título e quadro da seção de turmas, valores, FAQ, meta description e og:description). "Comprou depois do início da Turma 1?" → "Comprou depois que a turma começou? Você entra na turma seguinte." "A Turma 1 tem 10 vagas" → "Cada turma tem 10 vagas."
+- **Datas fixas removidas** (23/11 e sessão de preparação 20-21/11): passam a ser "informadas pelo WhatsApp".
+- Mensagens dos 6 links wa.me de compra: "…vaga na próxima turma da mentoria Do Zero ao App" (`na%20pr%C3%B3xima%20turma`).
+
+### Trechos jurídicos alterados (revisar)
+
+| Onde | Antes | Depois |
+|---|---|---|
+| Termos §2 | "A Turma 1 começa em 23 de novembro de 2026." | "A data de início de cada turma é informada pelo WhatsApp." |
+| Termos §2 | "sessão de preparação … sexta e sábado, 20 e 21 de novembro de 2026, em horário a agendar" | "em data e horário informados pelo WhatsApp" |
+| Termos §2 | "O acesso inclui a comunidade de alunos na plataforma Hotmart, onde o instrutor acompanha…" | (frase removida) |
+| Termos §2 | "Quem comprar depois do início da Turma 1 entra na próxima turma." | "Quem comprar depois do início de uma turma entra na turma seguinte." |
+| Política §6 | "Hotmart (pagamento, entrega da mentoria e comunidade de alunos)" | "Hotmart (pagamento e entrega da mentoria)" |
+
+"Última atualização" dos termos e da política: 16 de dezembro de 2026.
+
+### Conferência
+
+- Navegador em 1440px e 375px: sem rolagem horizontal e sem erros no console. Nenhuma ocorrência de "comunidade", "Turma 1", "23/11" ou "23 de novembro" no texto da home.
